@@ -7,7 +7,7 @@ print(suma(1, 2))
 # Calculo de la resta de 1 y 2
 def resta(a, b):
     return a - b
-
+# Calculo de la resta de 1 y 2
 print(resta(1, 2))
 
 def multiplicacion(a, b):
