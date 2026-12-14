@@ -14,7 +14,7 @@ def multiplicacion(a, b):
     return a * b            
 # Calculo de la multiplicacion de 1 y 2
 print(multiplicacion(1, 2))
-
+# Calculo de la division de 1 y 2
 def division(a, b):
     return a / b
 
